@@ -1,0 +1,28 @@
+{
+ "blend": {
+  "base": 1.0,
+  "v2": 1.0,
+  "v2b": 0.5,
+  "v3": 0.5,
+  "et1c": 1.0
+ },
+ "blend_space": "logit",
+ "threshold": 0.5,
+ "run_median_min_len": 24,
+ "et_clip": 0.002,
+ "contam_gate": {
+  "zero_run_len_min": 48,
+  "evt_rm_max": 0.05,
+  "evt_full_rm_range": [
+   0.1,
+   0.3
+  ],
+  "series_zero_frac_max": 0.95
+ },
+ "extreme_factor": 10,
+ "hedge_series": {
+  "internal_index": 842,
+  "building_id": 1281,
+  "meter": 0
+ }
+}

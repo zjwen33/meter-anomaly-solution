@@ -1,0 +1,21 @@
+{
+ "name": "v2",
+ "k": 5,
+ "seed": 0,
+ "lr": 0.1,
+ "iters": 600,
+ "leaves": 63,
+ "min_leaf": 200,
+ "l2": 1.0,
+ "max_bins": 255,
+ "easy_rate": 0.25,
+ "drop": [],
+ "use_lab": true,
+ "lab_run": true,
+ "feat2": true,
+ "eval_every": 50,
+ "save_models": true,
+ "max_features": 1.0,
+ "folds": null,
+ "extra": null
+}

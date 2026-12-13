@@ -1,0 +1,32 @@
+{
+ "name": "v2b",
+ "k": 5,
+ "seed": 0,
+ "lr": 0.1,
+ "iters": 600,
+ "leaves": 63,
+ "min_leaf": 200,
+ "l2": 1.0,
+ "max_bins": 255,
+ "easy_rate": 0.25,
+ "drop": [
+  "s_zero_summer",
+  "s_zero_winter",
+  "s_zero_warm",
+  "s_zero_cold",
+  "s_zero_long_frac",
+  "s_n_zero_runs24",
+  "s_max_zero_run",
+  "log_sqft",
+  "year_built",
+  "floor_count"
+ ],
+ "use_lab": true,
+ "lab_run": false,
+ "feat2": true,
+ "eval_every": 50,
+ "save_models": true,
+ "max_features": 1.0,
+ "folds": null,
+ "extra": null
+}

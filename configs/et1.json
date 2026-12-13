@@ -1,0 +1,11 @@
+{
+ "name": "et1",
+ "src": "v3",
+ "model": "et",
+ "trees": 150,
+ "mf": 0.25,
+ "leaf": 40,
+ "ms": 0.15,
+ "test": true,
+ "seed": 0
+}

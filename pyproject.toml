@@ -1,0 +1,29 @@
+[project]
+name = "meter-anomaly-solution"
+version = "1.0.0"
+description = "NTU 115-1 ML Engineering course - Kaggle building meter anomaly detection (final solution v12)"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+# Packages that determine the results: exact versions.
+dependencies = [
+    "numpy==2.5.3",
+    "pandas==3.0.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "joblib==1.6.0",
+    "threadpoolctl==3.7.0",
+    "python-dateutil==2.9.0.post0",
+    "six==1.17.0",
+]
+
+[dependency-groups]
+# Figures in notebooks/ and Jupyter / VS Code kernel; installed by `uv sync` (exact versions end up in uv.lock).
+notebooks = [
+    "matplotlib>=3.9",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+]
+
+[tool.uv]
+package = false
+default-groups = ["notebooks"]
